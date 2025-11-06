@@ -1762,6 +1762,41 @@ nav.scrolled {
             display: block;
         }
 
+        /* Small Link Buttons for Cards */
+.card-link-buttons {
+    display: flex;
+    gap: 0.5rem;
+    margin: 1rem 0;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    background: linear-gradient(135deg, rgba(0, 255, 255, 0.2), rgba(0, 128, 255, 0.2));
+    border: 1px solid rgba(0, 255, 255, 0.4);
+    border-radius: 20px;
+    color: #00ffff;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.card-link-btn:hover {
+    background: linear-gradient(135deg, rgba(0, 255, 255, 0.4), rgba(0, 128, 255, 0.4));
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 255, 255, 0.3);
+}
+
+.card-link-btn::before {
+    content: '';
+    font-size: 0.9rem;
+}
+
         /* Lightbox for full image view */
         .lightbox {
             display: none;
@@ -2997,6 +3032,11 @@ footer::before {
                 <div class="award-year">2025</div>
                 <h3>Encouragement Award - Green Voice Competition</h3>
                 <p>Participated in a community-centered contest promoting environmental awareness.</p>
+                <div class="card-link-buttons">
+                    <a href="https://www.facebook.com/TiengnoiXanh/posts/-verdant-sun-%C3%BD-t%C6%B0%E1%BB%9Fng-extracting-sio2-from-rice-husk-ash-to-make-semiconductors-c/122190522752085425/" target="_blank" class="card-link-btn" onclick="event.stopPropagation();">
+                        View Project
+                    </a>
+                </div>
             </div>
 
             <!-- HSGS Performance Card -->
@@ -3148,7 +3188,7 @@ footer::before {
                             </div>
                             <button class="view-details-btn">View Details →</button><br>
                             <a href="https://ijsrm.net/index.php/ijsrm/article/view/6631" target="_blank" rel="noopener noreferrer">
-    <button class="view-details-btn">🔗 Read Publication</button>
+    <button class="view-details-btn">Read Publication</button>
     </a>
                         </div>
                     </div>
@@ -3176,7 +3216,7 @@ footer::before {
                             </div>
                             <button class="view-details-btn">View Details →</button><br>
                             <a href="https://sites.google.com/view/nguyenminh212/projects/personal-project-ai-driven-traffic-light-control?authuser=0" target="_blank" rel="noopener noreferrer">
-    <button class="view-details-btn">🔗 View Project</button>
+    <button class="view-details-btn">View Project</button>
     </a>
                         </div>
                     </div>
@@ -3221,7 +3261,7 @@ footer::before {
         <p>The research demonstrates how data-driven approaches can improve operational efficiency in hospitality, enabling hotels to optimize pricing strategies, manage inventory more effectively, and reduce revenue loss from last-minute cancellations.</p>
         <p>The research demonstrates how data-driven approaches can improve operational efficiency in hospitality, enabling hotels to optimize pricing strategies, manage inventory more effectively, and reduce revenue loss from last-minute cancellations.</p>   
         <a href="https://ijsrm.net/index.php/ijsrm/article/view/6631" target="_blank" rel="noopener noreferrer">
-    <button class="view-details-btn">🔗 Read Publication</button>
+    <button class="view-details-btn">Read Publication</button>
     </a>
         <div class="research-meta" style="margin-top: 2rem;">
             <span class="meta-tag">Academic Research</span>
@@ -3305,7 +3345,7 @@ footer::before {
            target="_blank" 
            rel="noopener" 
            class="external-link-btn">
-            🔗 View Project
+            View Project
         </a>
         
         <div class="research-meta" style="margin-top: 2rem;">
@@ -3337,7 +3377,16 @@ footer::before {
             <div class="leadership-new-content">
                 <h3>Founder - Ant Community: Hospital Cultural Program</h3>
                 <p>Founded and led a student-run initiative dedicated to bringing joy, comfort, and cultural enrichment to hospital patients through music and live performances. Oversaw all aspects of organization, from recruiting and training student performers to coordinating with hospital administration and scheduling regular visits.</p>
+                <div class="card-link-buttons" style="justify-content: flex-start; margin-top: 1rem;">
+                    <a href="https://www.facebook.com/benhviendongda.vn/posts/-bv%C4%91k-%C4%91%E1%BB%91ng-%C4%91a-t%E1%BB%95-ch%E1%BB%A9c-ch%C6%B0%C6%A1ng-tr%C3%ACnh-tri-%C3%A2n-ng%C6%B0%E1%BB%9Di-cao-tu%E1%BB%95i-h%C6%B0%E1%BB%9Fng-%E1%BB%A9ng-th%C3%A1ng-h%C3%A0nh-%C4%91%E1%BB%99/1049716040488654/" target="_blank" class="card-link-btn" onclick="event.stopPropagation();">
+                        Đống Đa Hospital
+                    </a>
+                    <a href="https://www.facebook.com/benhviendakhoahuyenbavi/posts/ch%C6%B0%C6%A1ng-tr%C3%ACnh-xu%C3%A2n-y%C3%AAu-th%C6%B0%C6%A1ng-t%E1%BA%BFt-%C4%91ong-%C4%91%E1%BA%A7y-mang-%C3%A2m-nh%E1%BA%A1c-%C4%91%E1%BA%BFn-b%E1%BB%87nh-vi%E1%BB%87nh%C3%B2a-trong-kh/956007626629253/" target="_blank" class="card-link-btn" onclick="event.stopPropagation();">
+                        Ba Vì Hospital
+                    </a>
+                </div>
                 <div class="leadership-badge">2023 - Present</div>
+                
             </div>
         </div>
 
@@ -3360,6 +3409,27 @@ footer::before {
                 <div class="leadership-badge">2025</div>
             </div>
         </div>
+
+        <!-- Robolads Card (new style) -->
+<div class="leadership-new-card" onclick="openLeadershipModal('robolads')">
+    <div class="leadership-new-images">
+        <div class="leadership-img-container" style="background: rgba(0, 128, 255, 0.2); display: flex; align-items: center; justify-content: center; color: #0066ff;">
+            <img src="hsgs.jpg" alt="Robolads Image 1">
+        </div>
+        <div class="leadership-img-container" style="background: rgba(0, 128, 255, 0.2); display: flex; align-items: center; justify-content: center; color: #0066ff;">
+            <img src="hsgs1.jpg" alt="Robolads Image 2">
+        </div>
+        <div class="leadership-img-container" style="background: rgba(0, 128, 255, 0.2); display: flex; align-items: center; justify-content: center; color: #0066ff;">
+            <img src="hsgs2.jpg" alt="Robolads Image 3">
+        </div>
+    </div>
+    <div class="leadership-new-content">
+        <h3>Head of Human Resources - HSGS Robolads</h3>
+        <p>Led recruitment, coordination, and member development for the school's premier robotics club, fostering teamwork and innovation among aspiring engineers and tech enthusiasts.</p>
+        <div class="leadership-badge">2024-2025</div>
+    </div>
+</div>
+
     </div>
 </section>
 
@@ -3390,19 +3460,21 @@ footer::before {
                     <div class="scroll-image">
                         <img src="SOCIALWORK-20250712T091550Z-1-001/z6782421677832_2079e1f6e8bf1d448b8d3d4606cf61bb.jpg" alt="Event" style="width:100%; height: 100%; object-fit: cover; border-radius: 5px; display:block;">
                     </div>
+                    <div class="scroll-image">
+                        <img src="SOCIALWORK-20250712T091550Z-1-001/z6782423306676_e36fd414f8c68b1f92229cf5845f9079.jpg" alt="Event" style="width:100%; height: 100%; object-fit: cover; border-radius: 5px; display:block;">
+                    </div>
                 </div>
             </div>
 
             <!-- Ant Member Card -->
             <div class="leadership-card" onclick="openLeadershipModal('antmember')">
-                <h3>Ant Community - Organizing Member</h3>
-                <p>Helped run cultural performance events in hospitals to uplift patients and promote emotional well-being.</p>
+                <h3>Participated in events of the specialized Physics stream</h3>
+                <p>Competed in the school music contest, earning 1st prize, and led the Physics stream as Head, coordinating academic events and fostering a collaborative learning environment</p>
                 <div class="scroll-images">
                     <div class="scroll-image"><img src="SOCIALWORK-20250712T091550Z-1-001/z6782404219489_97c6392eafc2cb597e14752c838208fe (1).jpg" alt="Event 1" style="width:100%; height: 100%; object-fit: cover; border-radius: 5px; display:block;"></div>
                     <div class="scroll-image"><img src="SOCIALWORK-20250712T091550Z-1-001/z6782403378963_32c9681ca341b14dea5914f64fedf92a.jpg" alt="Event 2" style="width:100%; height: 100%; object-fit: cover; border-radius: 5px; display:block;"></div>
                     <div class="scroll-image"><img src="SOCIALWORK-20250712T091550Z-1-001/z6782468780685_7446280a783a7fb324bd7d61ac96b226.jpg" alt="Event 3" style="width:100%; height: 100%; object-fit: cover; border-radius: 5px; display:block;"></div>
                     <div class="scroll-image"><img src="SOCIALWORK-20250712T091550Z-1-001/z6784612979165_c40390f3c6d7f4c5ece018815cae927b.jpg" alt="Event 4" style="width:100%; height: 100%; object-fit: cover; border-radius: 5px; display:block;"></div>
-                    <div class="scroll-image"><img src="SOCIALWORK-20250712T091550Z-1-001/z6782423306676_e36fd414f8c68b1f92229cf5845f9079.jpg" alt="Event 5" style="width:100%; height: 100%; object-fit: cover; border-radius: 5px; display:block;"></div>
                 </div>
             </div>
 
@@ -3865,6 +3937,11 @@ footer::before {
                 <img src="z6782431132833_cf77c9e05402acb100b00b94db063d67.jpg" alt="Green Voice Certificate">
             </div>
         </div>
+        <div class="card-link-buttons">
+                    <a href="https://www.facebook.com/TiengnoiXanh/posts/-verdant-sun-%C3%BD-t%C6%B0%E1%BB%9Fng-extracting-sio2-from-rice-husk-ash-to-make-semiconductors-c/122190522752085425/" target="_blank" class="card-link-btn" onclick="event.stopPropagation();">
+                        View Project
+                    </a>
+                </div>
     </div>
 </div>
 
@@ -3929,6 +4006,7 @@ footer::before {
                 <img src="z6782791285399_0cfb357b385fcad56de33a2ca4a34a67.jpg" alt="Certificate">
                 <img src="cộng đồng kiến 2.jpg" alt="Community">
                 <img src="SOCIALWORK-20250712T091550Z-1-001/z6782421677832_2079e1f6e8bf1d448b8d3d4606cf61bb.jpg" alt="Event">
+                <img src="SOCIALWORK-20250712T091550Z-1-001/z6782423306676_e36fd414f8c68b1f92229cf5845f9079.jpg" alt="Event">
                 <button class="gallery-nav-btn prev" onclick="changeLeadershipImage('antfounder', -1)">&#8249;</button>
                 <button class="gallery-nav-btn next" onclick="changeLeadershipImage('antfounder', 1)">&#8250;</button>
                 <div class="image-counter"><span class="current-img">1</span> / <span class="total-img">6</span></div>
@@ -3953,10 +4031,20 @@ footer::before {
                     <img src="SOCIALWORK-20250712T091550Z-1-001/z6782421677832_2079e1f6e8bf1d448b8d3d4606cf61bb.jpg" alt="Thumb 6">
                 </div>
             </div>
+            
             <div class="leadership-modal-description">
                 <p>As the founder of Ant Community, I initiated a student-led program dedicated to bringing joy, comfort, and cultural enrichment to hospital patients through music and live performances.</p>
+                
                 <p>This initiative was born from recognizing the healing power of art and the importance of emotional support in healthcare settings. I oversaw all aspects of organization, from recruiting and training student performers to coordinating with hospital administration and scheduling regular visits.</p>
                 <p>The program has successfully brought smiles to countless patients, demonstrated the impact of youth-led community service, and fostered a culture of compassion among student participants.</p>
+                <div class="card-link-buttons" style="justify-content: flex-start; margin-top: 1.5rem;">
+                    <a href="https://www.facebook.com/benhviendongda.vn/posts/-bv%C4%91k-%C4%91%E1%BB%91ng-%C4%91a-t%E1%BB%95-ch%E1%BB%A9c-ch%C6%B0%C6%A1ng-tr%C3%ACnh-tri-%C3%A2n-ng%C6%B0%E1%BB%9Di-cao-tu%E1%BB%95i-h%C6%B0%E1%BB%9Fng-%E1%BB%A9ng-th%C3%A1ng-h%C3%A0nh-%C4%91%E1%BB%99/1049716040488654/" target="_blank" class="card-link-btn" onclick="event.stopPropagation();">
+                        Đông Đa Hospital
+                    </a>
+                    <a href="https://www.facebook.com/benhviendakhoahuyenbavi/posts/ch%C6%B0%C6%A1ng-tr%C3%ACnh-xu%C3%A2n-y%C3%AAu-th%C6%B0%C6%A1ng-t%E1%BA%BFt-%C4%91ong-%C4%91%E1%BA%A7y-mang-%C3%A2m-nh%E1%BA%A1c-%C4%91%E1%BA%BFn-b%E1%BB%87nh-vi%E1%BB%87nh%C3%B2a-trong-kh/956007626629253/" target="_blank" class="card-link-btn" onclick="event.stopPropagation();">
+                        Ba Vì Hospital
+                    </a>
+                </div>
             </div>
         </div>
     </div>
@@ -3966,7 +4054,7 @@ footer::before {
     <div class="leadership-modal-content">
         <div class="leadership-modal-header">
             <button class="leadership-modal-close" onclick="closeLeadershipModal('antmember')">&times;</button>
-            <h3>Ant Community - Organizing Member</h3>
+            <h3>Participated in events of the specialized Physics stream</h3>
             <div class="leadership-modal-year">2023-Present</div>
         </div>
         <div class="leadership-modal-body">
@@ -3993,14 +4081,10 @@ footer::before {
                 <div class="gallery-thumb" onclick="setLeadershipImage('antmember', 3)">
                     <img src="SOCIALWORK-20250712T091550Z-1-001/z6784612979165_c40390f3c6d7f4c5ece018815cae927b.jpg" alt="Thumb 4">
                 </div>
-                <div class="gallery-thumb" onclick="setLeadershipImage('antmember', 4)">
-                    <img src="SOCIALWORK-20250712T091550Z-1-001/z6782423306676_e36fd414f8c68b1f92229cf5845f9079.jpg" alt="Thumb 5">
-                </div>
             </div>
             <div class="leadership-modal-description">
-                <p>As an organizing member of Ant Community, I played an active role in planning and executing cultural performance events at hospitals throughout the city.</p>
-                <p>My responsibilities included coordinating performance schedules, managing logistics, and ensuring each event ran smoothly while maintaining a warm and supportive atmosphere for patients.</p>
-                <p>Through this work, I witnessed firsthand the transformative power of community service and the profound impact that small acts of kindness can have on people facing health challenges.</p>
+                <p>Competed in the school music contest, earning 1st prize, and led the Physics stream as Head, coordinating academic events and fostering a collaborative learning environment</p>
+                <p>Additionally, I organized study groups and peer tutoring sessions, promoting a culture of academic excellence and mutual support among students.</p>
             </div>
         </div>
     </div>
@@ -4204,11 +4288,11 @@ footer::before {
                 
                 <h4 style="color: #8000ff; margin-top: 2rem; margin-bottom: 1rem;">Leadership Responsibilities</h4>
                 <ul style="list-style: none; padding-left: 0;">
-                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(128, 0, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">🏀 Strategic game planning and in-game decision making</li>
-                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(128, 0, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">👥 Team coordination and motivation during practice and games</li>
-                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(128, 0, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">💪 Fostering team spirit and maintaining positive morale</li>
-                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(128, 0, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">🎯 Setting training goals and monitoring team progress</li>
-                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(128, 0, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">🤝 Building collaboration between teammates with different skill levels</li>
+                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(128, 0, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">Strategic game planning and in-game decision making</li>
+                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(128, 0, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">Team coordination and motivation during practice and games</li>
+                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(128, 0, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">Fostering team spirit and maintaining positive morale</li>
+                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(128, 0, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">Setting training goals and monitoring team progress</li>
+                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(128, 0, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">Building collaboration between teammates with different skill levels</li>
                 </ul>
                 
                 <h4 style="color: #8000ff; margin-top: 2rem; margin-bottom: 1rem;">Impact & Skills Developed</h4>
@@ -4218,22 +4302,27 @@ footer::before {
     </div>
 </div>
 
+<!-- Robolads Modal -->
 <div class="leadership-modal" id="leadershipModalRobolads">
     <div class="leadership-modal-content">
         <div class="leadership-modal-header">
             <button class="leadership-modal-close" onclick="closeLeadershipModal('robolads')">&times;</button>
             <h3>Head of Human Resources - HSGS Robolads</h3>
-            <div class="leadership-modal-year">2024-2025</div>
+            <div class="leadership-modal-year">2024–2025</div>
         </div>
+
         <div class="leadership-modal-body">
+            <!-- Gallery -->
             <div class="leadership-gallery-main" id="galleryRobolads">
-                <img src="hsgs.jpg" alt="tcb" class="active">
-                <img src="hsgs1.jpg" alt="tcb1">
-                <img src="hsgs2.jpg" alt="tcb2">
+                <img src="hsgs.jpg" alt="Robolads 1" class="active">
+                <img src="hsgs1.jpg" alt="Robolads 2">
+                <img src="hsgs2.jpg" alt="Robolads 3">
                 <button class="gallery-nav-btn prev" onclick="changeLeadershipImage('robolads', -1)">&#8249;</button>
                 <button class="gallery-nav-btn next" onclick="changeLeadershipImage('robolads', 1)">&#8250;</button>
                 <div class="image-counter"><span class="current-img">1</span> / <span class="total-img">3</span></div>
             </div>
+
+            <!-- Thumbnails -->
             <div class="leadership-gallery-thumbs" id="thumbsRobolads">
                 <div class="gallery-thumb active" onclick="setLeadershipImage('robolads', 0)">
                     <img src="hsgs.jpg" alt="Thumb 1">
@@ -4245,9 +4334,23 @@ footer::before {
                     <img src="hsgs2.jpg" alt="Thumb 3">
                 </div>
             </div>
+
+            <!-- Description -->
             <div class="leadership-modal-description">
-                <p>Managed recruitment, team coordination, and member development for HSGS Robolads, the school's premier robotics club, overseeing a team of passionate students interested in engineering and technology.</p>
-                <p>Developed recruitment strategies, organized training sessions, and fostered a collaborative environment that encouraged innovation and technical skill development among club members.</p>
+                <h4 style="color: #0066ff; margin-bottom: 1rem;">Leadership Role Overview</h4>
+                <p>As Head of Human Resources for <b>HSGS Robolads</b>, I managed recruitment, team coordination, and member development for the school's leading robotics club—home to students passionate about engineering, robotics, and innovation.</p>
+
+                <h4 style="color: #0066ff; margin-top: 2rem; margin-bottom: 1rem;">Key Responsibilities</h4>
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(0, 102, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">Designed recruitment campaigns to attract talented and motivated members</li>
+                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(0, 102, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">Coordinated communication and collaboration across multiple project teams</li>
+                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(0, 102, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">Organized training workshops for new members on robotics fundamentals</li>
+                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(0, 102, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">Assisted in project planning and inter-team support for competition readiness</li>
+                    <li style="padding: 0.5rem 0; border-left: 3px solid rgba(0, 102, 255, 0.5); padding-left: 1rem; margin-bottom: 0.5rem;">Fostered a collaborative, innovative, and inclusive club culture</li>
+                </ul>
+
+                <h4 style="color: #0066ff; margin-top: 2rem; margin-bottom: 1rem;">Impact & Skills Developed</h4>
+                <p>Through this leadership experience, I strengthened my skills in <b>organizational management, interpersonal communication, and leadership strategy</b>. Managing diverse members and projects enhanced my ability to resolve conflicts, delegate effectively, and nurture team potential — essential for both academic and professional growth.</p>
             </div>
         </div>
     </div>
